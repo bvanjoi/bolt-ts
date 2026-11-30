@@ -1,0 +1,29 @@
+  × Expected 'from'.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport2/index.ts:9:12]
+ 9 │ From
+   · ────
+   ╰────
+
+  × Expected 'String'.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport2/index.ts:9:12]
+ 9 │ From
+   · ────
+   ╰────
+
+  × Unexpected keyword or identifier.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport2/index.ts:9:12]
+ 9 │ From
+   · ────
+   ╰────
+
+  × Cannot find module '' or its corresponding type declarations.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport2/index.ts:9:12]
+ 9 │ From
+   · ────
+   ╰────
+
+  × Cannot find name 'From'.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport2/index.ts:9:12]
+ 9 │ From
+   · ────
+   ╰────

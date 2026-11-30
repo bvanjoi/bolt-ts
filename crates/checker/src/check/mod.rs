@@ -367,6 +367,7 @@ pub struct TyChecker<'cx> {
     resolving_symbol: SymbolID,
     empty_ty_literal_symbol: SymbolID,
     undefined_symbol: SymbolID,
+    unknown_symbol: SymbolID,
     empty_symbols: &'cx SymbolTable,
 
     enum_number_index_info: std::cell::OnceCell<&'cx ty::IndexInfo<'cx>>,
@@ -681,6 +682,7 @@ impl<'cx> TyChecker<'cx> {
             (empty_ty_literal_symbol,   SymbolName::Type,                               SymbolFlags::TYPE_LITERAL,  None,                                               EMPTY_TYPE_LITERAL),
             (undefined_symbol,          SymbolName::Atom(keyword::KW_UNDEFINED),        SymbolFlags::PROPERTY,      Some(SymbolLinks::default()
                                                                                                                             .with_ty(undefined_widening_ty)),           UNDEFINED),
+            (unknown_symbol,            SymbolName::Atom(keyword::IDENT_UNKNOWN),       SymbolFlags::PROPERTY,       None,                                              UNKNOWN),
         });
 
         global_symbols
@@ -781,6 +783,7 @@ impl<'cx> TyChecker<'cx> {
             resolving_symbol,
             empty_ty_literal_symbol,
             undefined_symbol,
+            unknown_symbol,
 
             empty_symbols,
             structure_members_placeholder,

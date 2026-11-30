@@ -1,0 +1,5 @@
+  × Cannot find name 'SomeNonExistingName'.
+   ╭─[../../tests/compiler/declarationEmitUnknownImport/index.ts:8:14]
+ 8 │ SomeNonExistingName
+   · ───────────────────
+   ╰────

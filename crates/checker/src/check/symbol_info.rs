@@ -740,7 +740,7 @@ impl<'cx> super::TyChecker<'cx> {
             return Symbol::ERR;
         }
         let symbol = self.get_merged_symbol(id);
-        if symbol == Symbol::ERR || DONT_RESOLVE_ALIAS {
+        if DONT_RESOLVE_ALIAS || symbol == Symbol::ERR {
             return symbol;
         }
         let flags = self.symbol(symbol).flags;
