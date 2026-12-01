@@ -83,6 +83,10 @@ impl BinderState<'_, '_, '_> {
             name
         };
         if let Some(name) = name {
+            if name.to_string(self.atoms) == "D" {
+                dbg!(123);
+                dbg!(location);
+            }
             let old = self
                 .get_symbol_table_by_location(location)
                 .and_then(|t| t.0.get(&name))

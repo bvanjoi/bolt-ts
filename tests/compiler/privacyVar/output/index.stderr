@@ -1,0 +1,167 @@
+  × Property 'C3_v1_private' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:16:17]
+ 16 │ C3_v1_private
+    · ─────────────
+    ╰────
+
+  × Property 'C3_v2_public' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:18:16]
+ 18 │ C3_v2_public
+    · ────────────
+    ╰────
+
+  × Property 'C3_v3_private' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:20:17]
+ 20 │ C3_v3_private
+    · ─────────────
+    ╰────
+
+  × Property 'C3_v4_public' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:22:16]
+ 22 │ C3_v4_public
+    · ────────────
+    ╰────
+
+  × Property 'C4_v1_private' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:37:17]
+ 37 │ C4_v1_private
+    · ─────────────
+    ╰────
+
+  × Property 'C4_v2_public' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:39:16]
+ 39 │ C4_v2_public
+    · ────────────
+    ╰────
+
+  × Property 'C4_v3_private' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:41:17]
+ 41 │ C4_v3_private
+    · ─────────────
+    ╰────
+
+  × Property 'C4_v4_public' has no initializer and is not definitely assigned
+  │ in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:43:16]
+ 43 │ C4_v4_public
+    · ────────────
+    ╰────
+
+  × Property 'm2_C3_v1_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:83:17]
+ 83 │ m2_C3_v1_private
+    · ────────────────
+    ╰────
+
+  × Property 'm2_C3_v2_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:85:16]
+ 85 │ m2_C3_v2_public
+    · ───────────────
+    ╰────
+
+  × Property 'm2_C3_v3_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:87:17]
+ 87 │ m2_C3_v3_private
+    · ────────────────
+    ╰────
+
+  × Property 'm2_C3_v4_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+    ╭─[../../tests/compiler/privacyVar/index.ts:89:16]
+ 89 │ m2_C3_v4_public
+    · ───────────────
+    ╰────
+
+  × Property 'm2_C4_v1_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:104:17]
+ 104 │ m2_C4_v1_private
+     · ────────────────
+     ╰────
+
+  × Property 'm2_C4_v2_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:106:16]
+ 106 │ m2_C4_v2_public
+     · ───────────────
+     ╰────
+
+  × Property 'm2_C4_v3_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:108:17]
+ 108 │ m2_C4_v3_private
+     · ────────────────
+     ╰────
+
+  × Property 'm2_C4_v4_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:110:16]
+ 110 │ m2_C4_v4_public
+     · ───────────────
+     ╰────
+
+  × Property 'glo_C3_v1_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:149:13]
+ 149 │ glo_C3_v1_private
+     · ─────────────────
+     ╰────
+
+  × Property 'glo_C3_v2_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:151:12]
+ 151 │ glo_C3_v2_public
+     · ────────────────
+     ╰────
+
+  × Property 'glo_C3_v3_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:153:13]
+ 153 │ glo_C3_v3_private
+     · ─────────────────
+     ╰────
+
+  × Property 'glo_C3_v4_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:155:12]
+ 155 │ glo_C3_v4_public
+     · ────────────────
+     ╰────
+
+  × Property 'glo_C4_v1_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:170:13]
+ 170 │ glo_C4_v1_private
+     · ─────────────────
+     ╰────
+
+  × Property 'glo_C4_v2_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:172:12]
+ 172 │ glo_C4_v2_public
+     · ────────────────
+     ╰────
+
+  × Property 'glo_C4_v3_private' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:174:13]
+ 174 │ glo_C4_v3_private
+     · ─────────────────
+     ╰────
+
+  × Property 'glo_C4_v4_public' has no initializer and is not definitely
+  │ assigned in the constructor.
+     ╭─[../../tests/compiler/privacyVar/index.ts:176:12]
+ 176 │ glo_C4_v4_public
+     · ────────────────
+     ╰────
