@@ -1,0 +1,92 @@
+  × Expected ')'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:12:26]
+ 12 │ {
+    · ─
+    ╰────
+
+  × ')' expected.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:14:5]
+ 14 │ {
+    · ─
+    ╰────
+
+Advice: 
+  ☞ Expected to find a '(' to match the ')' token here.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:13:5]
+ 13 │ w
+    · ─
+    ╰────
+
+  × Declaration or statement expected.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:18:13]
+ 18 │ with
+    · ────
+    ╰────
+
+  × Expected ')'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:18:39]
+ 18 │ {
+    · ─
+    ╰────
+
+  × Unexpected keyword or identifier.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:18:18]
+ 18 │ ((a2 + a3 > 0) && a1
+    · ────────────────────
+    ╰────
+
+  × ')' expected.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:21:35]
+ 21 │ ;
+    · ─
+    ╰────
+
+Advice: 
+  ☞ Expected to find a '(' to match the ')' token here.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:21:17]
+ 21 │ (
+    · ─
+    ╰────
+
+  × Cannot find name 'x'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:19:29]
+ 19 │ x
+    · ─
+    ╰────
+
+  × Operator '+' cannot be applied to types 'undefined' and 'number'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:12:13]
+ 12 │ a2 + a3
+    · ───────
+    ╰────
+
+  × Operator '+' cannot be applied to types 'undefined' and 'number'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:12:13]
+ 12 │ a2 + a3
+    · ───────
+    ╰────
+
+  × 'a2' is possibly 'undefined'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:13:13]
+ 13 │ a2
+    · ──
+    ╰────
+
+  × 'i' implicitly has type 'any' because it does not have a type annotation
+  │ and is referenced directly or indirectly in its own initializer.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:16:17]
+ 16 │ i
+    · ─
+    ╰────
+
+  × Operator '+' cannot be applied to types 'undefined' and 'number'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:18:20]
+ 18 │ a2 + a3
+    · ───────
+    ╰────
+
+  × Operator '>' cannot be applied to types 'string' and 'number'.
+    ╭─[../../tests/compiler/missingCloseParenStatements/index.ts:21:28]
+ 21 │ a1 > 5
+    · ──────
+    ╰────

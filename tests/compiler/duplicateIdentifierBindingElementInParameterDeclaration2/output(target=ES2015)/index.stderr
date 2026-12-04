@@ -1,0 +1,744 @@
+  × Duplicate identifier 'a'.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a, [a
+   · ┬   ─
+   · ╰── Previous definition here
+   ╰────
+
+  × Duplicate identifier 'b'.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:27]
+ 7 │ b]], {b
+   · ┬     ─
+   · ╰── Previous definition here
+   ╰────
+
+  × Duplicate identifier 'a'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:17]
+ 23 │ a, a
+    · ┬  ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'b'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:33:19]
+ 33 │ b}, {b
+    · ┬    ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'c'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c,[c
+    · ┬  ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'c'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c,[c],[[c
+    · ┬       ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'd'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d, d:{d
+    · ┬     ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'e'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e, e: {e
+    · ┬      ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'e'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:27]
+ 81 │ e, e: {e}}, {e
+    · ┬            ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'e'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e, e: {e}}, {e}, [d,e
+    · ┬                   ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'e'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e, e: {e}}, {e}, [d,e, [[e
+    · ┬                        ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'e'.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:48]
+ 81 │ e, e: {e}}, {e}, [d,e, [[e]]], ...e
+    · ┬                                 ─
+    · ╰── Previous definition here
+    ╰────
+
+  × Duplicate identifier 'f'.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:20]
+ 124 │ f, ...f
+     · ┬     ─
+     · ╰── Previous definition here
+     ╰────
+
+  × Parameter 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:13]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:21]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:21]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:21]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:21]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:17]
+ 7 │ a
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:21]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:27]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+   ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:7:27]
+ 7 │ b
+   · ─
+   ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:14]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:17]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:14]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:17]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:14]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:17]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:14]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'a' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:23:17]
+ 23 │ a
+    · ─
+    ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:33:14]
+ 33 │ b
+    · ─
+    ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:33:14]
+ 33 │ b
+    · ─
+    ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:33:19]
+ 33 │ b
+    · ─
+    ╰────
+
+  × Binding element 'b' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:33:19]
+ 33 │ b
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:14]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:17]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'c' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:39:22]
+ 39 │ c
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:14]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:14]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:14]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:14]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:14]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:69:20]
+ 69 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:14]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:14]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:14]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:14]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:14]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:21]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:27]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:27]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'd' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:32]
+ 81 │ d
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:34]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Binding element 'e' implicitly has an 'any' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:39]
+ 81 │ e
+    · ─
+    ╰────
+
+  × Rest parameter 'e' implicitly has an 'any[]' type.
+    ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:81:44]
+ 81 │  ...e
+    · ─────
+    ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:14]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:20]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:14]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:20]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:14]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:20]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:14]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Binding element 'f' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:124:20]
+ 124 │ f
+     · ─
+     ╰────
+
+  × Parameter 'a' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:134:13]
+ 134 │ a
+     · ─
+     ╰────
+
+  × Parameter 'a' implicitly has an 'any' type.
+     ╭─[../../tests/compiler/duplicateIdentifierBindingElementInParameterDeclaration2/index.ts:134:24]
+ 134 │ a
+     · ─
+     ╰────

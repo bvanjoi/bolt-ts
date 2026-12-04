@@ -1,0 +1,96 @@
+  × Variable 'i3_i' is used before being assigned.
+     ╭─[../../tests/compiler/commentsInheritance/index.ts:169:8]
+ 169 │ i3_i
+     · ────
+     ╰────
+
+  × Property 'i1_p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:28:12]
+ 28 │ i1_p1
+    · ─────
+    ╰────
+
+  × Property 'i1_l1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:33:12]
+ 33 │ i1_l1
+    · ─────
+    ╰────
+
+  × Property 'i1_nc_p1' has no initializer and is not definitely assigned in
+  │ the constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:35:12]
+ 35 │ i1_nc_p1
+    · ────────
+    ╰────
+
+  × Property 'i1_nc_l1' has no initializer and is not definitely assigned in
+  │ the constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:39:12]
+ 39 │ i1_nc_l1
+    · ────────
+    ╰────
+
+  × Property 'p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:42:12]
+ 42 │ p1
+    · ──
+    ╰────
+
+  × Property 'l1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:48:12]
+ 48 │ l1
+    · ──
+    ╰────
+
+  × Property 'nc_p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:51:12]
+ 51 │ nc_p1
+    · ─────
+    ╰────
+
+  × Property 'nc_l1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:57:12]
+ 57 │ nc_l1
+    · ─────
+    ╰────
+
+  × Property 'c2_nc_p1' has no initializer and is not definitely assigned in
+  │ the constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:74:12]
+ 74 │ c2_nc_p1
+    · ────────
+    ╰────
+
+  × Property 'p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:82:12]
+ 82 │ p1
+    · ──
+    ╰────
+
+  × Property 'nc_p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+    ╭─[../../tests/compiler/commentsInheritance/index.ts:91:12]
+ 91 │ nc_p1
+    · ─────
+    ╰────
+
+  × Property 'p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+     ╭─[../../tests/compiler/commentsInheritance/index.ts:108:12]
+ 108 │ p1
+     · ──
+     ╰────
+
+  × Property 'nc_p1' has no initializer and is not definitely assigned in the
+  │ constructor.
+     ╭─[../../tests/compiler/commentsInheritance/index.ts:117:12]
+ 117 │ nc_p1
+     · ─────
+     ╰────

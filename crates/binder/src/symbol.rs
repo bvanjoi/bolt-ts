@@ -14,6 +14,8 @@ pub enum SymbolName {
         symbol_id: SymbolID,
     },
     Atom(Atom),
+    // `"module_name"` in typescript
+    AmbientModule(Atom),
     EleNum(F64Represent),
     ClassExpr,
     Array,
@@ -274,6 +276,7 @@ impl Symbol {
     pub const RESOLVING: SymbolID = SymbolID::RESOLVING;
     pub const EMPTY_TYPE_LITERAL: SymbolID = SymbolID::EMPTY_TYPE_LITERAL;
     pub const UNDEFINED: SymbolID = SymbolID::UNDEFINED;
+    pub const UNKNOWN: SymbolID = SymbolID::UNKNOWN;
 
     pub fn can_have_symbol(node: bolt_ts_ast::Node<'_>) -> bool {
         use bolt_ts_ast::Node::*;
@@ -314,6 +317,11 @@ impl Symbol {
                 .is_some_and(|ns| ns.block.is_none())
         })
     }
+    pub fn has_export_assignment_symbol(&self) -> bool {
+        self.exports
+            .as_ref()
+            .is_some_and(|exports| exports.0.contains_key(&SymbolName::ExportEquals))
+    }
 }
 
 bolt_ts_utils::module_index!(SymbolID);
@@ -342,6 +350,10 @@ impl SymbolID {
     pub(super) const UNDEFINED: Self = SymbolID {
         module: ModuleID::TRANSIENT,
         index: 5,
+    };
+    pub(super) const UNKNOWN: Self = SymbolID {
+        module: ModuleID::TRANSIENT,
+        index: 6,
     };
 
     pub fn is_transient(&self) -> bool {

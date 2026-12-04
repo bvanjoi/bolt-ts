@@ -83,6 +83,10 @@ impl BinderState<'_, '_, '_> {
             name
         };
         if let Some(name) = name {
+            if name.to_string(self.atoms) == "D" {
+                dbg!(123);
+                dbg!(location);
+            }
             let old = self
                 .get_symbol_table_by_location(location)
                 .and_then(|t| t.0.get(&name))
@@ -143,6 +147,19 @@ impl BinderState<'_, '_, '_> {
                                 && ident.name == keyword::IDENT_EMPTY
                             {
                                 // TODO: delay error reporting
+                            } else if old_symbol
+                                .flags
+                                .contains(SymbolFlags::BLOCK_SCOPED_VARIABLE)
+                            {
+                                let error = Box::new(errors::CannotRedeclareBlockScopedVariableX {
+                                    span: declaration_name.span(),
+                                    name: name.to_string(self.atoms),
+                                    original_span: old_decl
+                                        .name()
+                                        .map(|name| name.span())
+                                        .unwrap_or(old_decl.span()),
+                                });
+                                self.push_error(error);
                             } else {
                                 let error = Box::new(errors::DuplicateIdentifier {
                                     span: declaration_name.span(),
